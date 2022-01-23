@@ -1,1 +1,1 @@
-# Single-cell RNA-Seq
+# Seurat
